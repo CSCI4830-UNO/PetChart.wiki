@@ -1,5 +1,3 @@
-# Product Backlog
-
 | Description | Priority | Status | Issue Link |
 |---|:-:|:-:|---|
 | Send email with pet history | High | Not Started | https://github.com/CSCI4830-UNO/PetChart/issues/17 |
